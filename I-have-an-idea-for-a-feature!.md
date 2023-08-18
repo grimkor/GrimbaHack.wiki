@@ -1,0 +1,1 @@
+Without sounding too rude I don't generally take ideas or requests for new features but I will listen to feedback from existing features. Put it in a github issue and don't have any expectations on it being done, this is a hobby for me and I don't get any benefits for working on this.
