@@ -1,0 +1,1 @@
+Please use the github issues tab, it's almost impossible to track conversations and see what needs fixing without it. When filing an issue please upload the error and log files found in `<install directory>/BepInEx/` 
